@@ -1,7 +1,7 @@
 #ifndef IPISSENDER_H
 #define IPISSENDER_H
 
-#include "IbisSender/ibissender.h"
+#include "ibissender.h"
 
 class IpisSender : public IbisSender
 {
